@@ -1,30 +1,30 @@
-# 🤖 DIO Agent
+﻿# ðŸ¤– DIO Agent
 
-> Seu mentor com Inteligência Artificial para aprender mais e melhor na [DIO](https://dio.me).
+> Seu mentor com InteligÃªncia Artificial para aprender mais e melhor na [DIO](https://dio.me).
 
-O **DIO Agent** é um agente de IA que acompanha você na sua jornada de estudos. Ele conhece as experiências da DIO (Bootcamps, Formações, Cursos, Desafios e muito mais) e ajuda você a estudar, praticar e planejar a sua carreira.
+O **DIO Agent** Ã© um agente de IA que acompanha vocÃª na sua jornada de estudos. Ele conhece as experiÃªncias da DIO (Bootcamps, FormaÃ§Ãµes, Cursos, Desafios e muito mais) e ajuda vocÃª a estudar, praticar e planejar a sua carreira.
 
-Você não precisa saber programar nem instalar nada complicado. Em **3 passos**, o seu mentor está pronto para usar.
-
----
-
-## ✨ Três palavras para começar
-
-- 🧠 **Agente de IA:** um chatbot responde perguntas. Um *agente* vai além: lê, planeja e executa passos para ajudar você a alcançar um objetivo. É a diferença entre alguém que explica o caminho e alguém que caminha junto com você.
-- 🖥️ **Harness:** é o programa onde o agente roda. O agente é o mentor, e o harness é a sala onde vocês se encontram. O mesmo mentor atende em salas diferentes, por isso o DIO Agent funciona em vários harnesses.
-- 🧩 **Skill:** é uma habilidade do agente, descrita em um guia passo a passo. Você não precisa chamar a skill: o agente percebe o que você precisa e usa a certa sozinho.
-
-Esses e outros termos estão no [Glossário](docs/glossary.md).
+VocÃª nÃ£o precisa saber programar nem instalar nada complicado. Em **3 passos**, o seu mentor estÃ¡ pronto para usar.
 
 ---
 
-## 🚀 Comece em 3 passos
+## âœ¨ TrÃªs palavras para comeÃ§ar
 
-### 1️⃣ Instale um harness
+- ðŸ§  **Agente de IA:** um chatbot responde perguntas. Um *agente* vai alÃ©m: lÃª, planeja e executa passos para ajudar vocÃª a alcanÃ§ar um objetivo. Ã‰ a diferenÃ§a entre alguÃ©m que explica o caminho e alguÃ©m que caminha junto com vocÃª.
+- ðŸ–¥ï¸ **Harness:** Ã© o programa onde o agente roda. O agente Ã© o mentor, e o harness Ã© a sala onde vocÃªs se encontram. O mesmo mentor atende em salas diferentes, por isso o DIO Agent funciona em vÃ¡rios harnesses.
+- ðŸ§© **Skill:** Ã© uma habilidade do agente, descrita em um guia passo a passo. VocÃª nÃ£o precisa chamar a skill: o agente percebe o que vocÃª precisa e usa a certa sozinho.
 
-Recomendamos o **Google Antigravity**, que tem limites de uso generosos para quem está começando. Mas qualquer harness da lista funciona: escolha um e siga a instalação da documentação oficial dele.
+Esses e outros termos estÃ£o no [GlossÃ¡rio](docs/glossary.md).
 
-| Harness | Documentação oficial |
+---
+
+## ðŸš€ Comece em 3 passos
+
+### 1ï¸âƒ£ Instale um harness
+
+Recomendamos o **Google Antigravity**, que tem limites de uso generosos para quem estÃ¡ comeÃ§ando. Mas qualquer harness da lista funciona: escolha um e siga a instalaÃ§Ã£o da documentaÃ§Ã£o oficial dele.
+
+| Harness | DocumentaÃ§Ã£o oficial |
 |---------|----------------------|
 | Google Antigravity (recomendado) | https://antigravity.google/docs |
 | Claude Code | https://code.claude.com/docs |
@@ -32,111 +32,133 @@ Recomendamos o **Google Antigravity**, que tem limites de uso generosos para que
 | OpenCode | https://opencode.ai/docs |
 | Hermes | https://hermes-agent.nousresearch.com/docs |
 
-### 2️⃣ Baixe o DIO Agent e abra no harness
+### 2ï¸âƒ£ Baixe o DIO Agent e abra no harness
 
-Baixe este repositório do jeito mais simples para você:
+Baixe este repositÃ³rio do jeito mais simples para vocÃª:
 
 - **Com Git:** no terminal, rode `git clone https://github.com/digitalinnovationone/dio-agent.git`
-- **Sem Git:** no topo desta página, clique no botão verde **Code**, depois em **Download ZIP**, e extraia a pasta.
+- **Sem Git:** no topo desta pÃ¡gina, clique no botÃ£o verde **Code**, depois em **Download ZIP**, e extraia a pasta.
 
-Depois, abra no harness a pasta do projeto, a que tem o arquivo `AGENTS.md` (pelo Git, ela se chama `dio-agent`; pelo .zip, `dio-agent-main`). O harness lê esse arquivo sozinho, e o agente já sabe quem é: o seu mentor de estudos da DIO.
+Depois, abra no harness a pasta do projeto, a que tem o arquivo `AGENTS.md` (pelo Git, ela se chama `dio-agent`; pelo .zip, `dio-agent-main`). O harness lÃª esse arquivo sozinho, e o agente jÃ¡ sabe quem Ã©: o seu mentor de estudos da DIO.
 
-### 3️⃣ Converse
+### 3ï¸âƒ£ Converse
 
-Fale naturalmente, com as suas palavras. Nas primeiras vezes, vale usar um dos [modelos de prompt](#-modelos-de-prompt) abaixo: quanto mais contexto você dá, melhor o agente ajuda.
+Fale naturalmente, com as suas palavras. Nas primeiras vezes, vale usar um dos [modelos de prompt](#-modelos-de-prompt) abaixo: quanto mais contexto vocÃª dÃ¡, melhor o agente ajuda.
 
 ---
 
-## 🧩 As skills do agente
+## ðŸ§© As skills do agente
 
 | Skill | Para que serve | Experimente pedir |
 |-------|----------------|-------------------|
 | [Plano de estudos](skills/study-plan/SKILL.md) | Organiza o que estudar, em que ordem e em quanto tempo | "Quero concluir este Bootcamp em 2 meses, me ajuda?" |
-| [Destravar desafio](skills/unblock-challenge/SKILL.md) | Conduz você até a solução de um desafio, sem dar a resposta pronta | "Travei nesse desafio, me ajuda?" |
-| [Explicar conceito](skills/explain-concept/SKILL.md) | Explica conceitos de forma simples, com analogias e exemplos | "Não entendi o que é uma API." |
-| [Pesquisa na web](skills/web-search/SKILL.md) | Responde dúvidas atuais (versões, lançamentos, mercado) com fontes citadas | "Qual a versão estável do Node hoje?" |
-| [Revisão de portfólio](skills/portfolio-review/SKILL.md) | Dá feedback sobre o seu portfólio e GitHub antes de buscar vagas | "O que falta no meu GitHub para uma vaga júnior?" |
-| [Caminho AI Builder](skills/ai-builder-path/SKILL.md) | Ajuda você a escolher o próximo passo na Carreira AI Builder | "Qual Formação AI Builder combina comigo?" |
+| [Destravar desafio](skills/unblock-challenge/SKILL.md) | Conduz vocÃª atÃ© a soluÃ§Ã£o de um desafio, sem dar a resposta pronta | "Travei nesse desafio, me ajuda?" |
+| [Explicar conceito](skills/explain-concept/SKILL.md) | Explica conceitos de forma simples, com analogias e exemplos | "NÃ£o entendi o que Ã© uma API." |
+| [Pesquisa na web](skills/web-search/SKILL.md) | Responde dÃºvidas atuais (versÃµes, lanÃ§amentos, mercado) com fontes citadas | "Qual a versÃ£o estÃ¡vel do Node hoje?" |
+| [RevisÃ£o de portfÃ³lio](skills/portfolio-review/SKILL.md) | DÃ¡ feedback sobre o seu portfÃ³lio e GitHub antes de buscar vagas | "O que falta no meu GitHub para uma vaga jÃºnior?" |
+| [Caminho AI Builder](skills/ai-builder-path/SKILL.md) | Ajuda vocÃª a escolher o prÃ³ximo passo na Carreira AI Builder | "Qual FormaÃ§Ã£o AI Builder combina comigo?" |
+| [Análise de vulnerabilidades](skills/vulnerability-analysis/SKILL.md) | Identifica falhas, avalia riscos e orienta correções seguras | "Analise este código em busca de vulnerabilidades." |
 
-A pesquisa na web usa a busca do seu harness. Se ele não tiver busca própria, veja [como conectar o You.com](docs/youcom-mcp.md), que tem uma opção gratuita.
+A pesquisa na web usa a busca do seu harness. Se ele nÃ£o tiver busca prÃ³pria, veja [como conectar o You.com](docs/youcom-mcp.md), que tem uma opÃ§Ã£o gratuita.
 
 ---
 
-## 📝 Modelos de prompt
+## ðŸ“ Modelos de prompt
 
-Copie, preencha o que está entre colchetes e envie. Não precisa de formato perfeito: o agente pede mais detalhes se precisar.
+Copie, preencha o que estÃ¡ entre colchetes e envie. NÃ£o precisa de formato perfeito: o agente pede mais detalhes se precisar.
 
-**🗺️ Plano de estudos**
+**ðŸ—ºï¸ Plano de estudos**
 
 ```
 Quero montar um plano de estudos.
 - Meu objetivo: [ex: ser dev back-end, concluir um Bootcamp]
-- O que quero fazer na DIO: [link ou nome do Bootcamp, Formação, Aceleração ou Carreira]
-- O que já tenho: [um plano de ação ou de estudos, se tiver]
-- Meu nível hoje: [iniciante, intermediário, avançado]
-- Tempo disponível: [ex: 1 hora por dia, de segunda a sexta]
+- O que quero fazer na DIO: [link ou nome do Bootcamp, FormaÃ§Ã£o, AceleraÃ§Ã£o ou Carreira]
+- O que jÃ¡ tenho: [um plano de aÃ§Ã£o ou de estudos, se tiver]
+- Meu nÃ­vel hoje: [iniciante, intermediÃ¡rio, avanÃ§ado]
+- Tempo disponÃ­vel: [ex: 1 hora por dia, de segunda a sexta]
 ```
 
-**🔓 Destravar desafio**
+**ðŸ”“ Destravar desafio**
 
 ```
-Estou travado em um Desafio de [Código, Projeto ou Criativo] da DIO.
-- O que o desafio pede: [cole o enunciado ou, no Desafio de Projeto, o link do repositório do desafio]
+Estou travado em um Desafio de [CÃ³digo, Projeto ou Criativo] da DIO.
+- O que o desafio pede: [cole o enunciado ou, no Desafio de Projeto, o link do repositÃ³rio do desafio]
 - Onde eu travei: [explique o ponto da dificuldade]
-- Meu código ou repositório: [cole o código ou o link, se tiver]
+- Meu cÃ³digo ou repositÃ³rio: [cole o cÃ³digo ou o link, se tiver]
 Me ajuda a destravar sem dar a resposta pronta.
 ```
 
-**💡 Explicar conceito**
+**ðŸ’¡ Explicar conceito**
 
 ```
-Me explica o conceito de [ex: API, laço de repetição, herança].
-- Meu nível: [nunca vi, já ouvi falar, quero aprofundar]
+Me explica o conceito de [ex: API, laÃ§o de repetiÃ§Ã£o, heranÃ§a].
+- Meu nÃ­vel: [nunca vi, jÃ¡ ouvi falar, quero aprofundar]
 ```
 
-**🧭 Caminho AI Builder**
+**ðŸ§­ Caminho AI Builder**
 
 ```
-Quero escolher meu próximo passo na Carreira AI Builder.
-- O que quero construir com IA: [ex: um produto para o meu negócio, um software, agentes que automatizam processos, ainda não sei]
-- Minha experiência com programação: [nenhuma, o básico, trabalho com desenvolvimento]
+Quero escolher meu prÃ³ximo passo na Carreira AI Builder.
+- O que quero construir com IA: [ex: um produto para o meu negÃ³cio, um software, agentes que automatizam processos, ainda nÃ£o sei]
+- Minha experiÃªncia com programaÃ§Ã£o: [nenhuma, o bÃ¡sico, trabalho com desenvolvimento]
 - Meu objetivo: [ex: mudar de carreira, tirar uma ideia do papel]
 ```
 
 ---
 
-## 🔄 Mantenha o DIO Agent atualizado
+## ðŸ”„ Mantenha o DIO Agent atualizado
 
-O DIO Agent evolui com o tempo. Se você usou Git, rode `git pull` no terminal, dentro da pasta (ou peça para o próprio agente rodar). Se baixou o .zip, baixe de novo.
+O DIO Agent evolui com o tempo. Se vocÃª usou Git, rode `git pull` no terminal, dentro da pasta (ou peÃ§a para o prÃ³prio agente rodar). Se baixou o .zip, baixe de novo.
 
 ---
 
-## 🗂️ Estrutura do repositório
+## ðŸ—‚ï¸ Estrutura do repositÃ³rio
 
 ```
 dio-agent/
-├── README.md                Este guia
-├── AGENTS.md                Definição do agente (lida pelo harness)
-├── CLAUDE.md                Atalho para o Claude Code
-├── agent/
-│   ├── persona.md           A personalidade e o tom do agente
-│   └── knowledge/           O que o agente sabe sobre a DIO
-├── skills/                  Uma pasta por skill, cada uma com o seu SKILL.md
-└── docs/
-    ├── glossary.md          Glossário de termos
-    └── youcom-mcp.md        Como conectar a busca do You.com
+â”œâ”€â”€ README.md                Este guia
+â”œâ”€â”€ AGENTS.md                DefiniÃ§Ã£o do agente (lida pelo harness)
+â”œâ”€â”€ CLAUDE.md                Atalho para o Claude Code
+â”œâ”€â”€ agent/
+â”‚   â”œâ”€â”€ persona.md           A personalidade e o tom do agente
+â”‚   â””â”€â”€ knowledge/           O que o agente sabe sobre a DIO
+â”œâ”€â”€ skills/                  Uma pasta por skill, cada uma com o seu SKILL.md
+â””â”€â”€ docs/
+    â”œâ”€â”€ glossary.md          GlossÃ¡rio de termos
+    â””â”€â”€ youcom-mcp.md        Como conectar a busca do You.com
 ```
 
 ---
 
-## 🤝 Contribua
+## ðŸ¤ Contribua
 
 Tem uma ideia de skill? Veja [como criar uma skill](skills/README.md) e abra um pull request.
 
 ---
 
-## 💬 Sobre este projeto
+## ðŸ’¬ Sobre este projeto
 
-O DIO Agent foi criado para acompanhar você nos Bootcamps e Formações da DIO. A ideia é simples: aprender na era da IA fica mais fácil quando você tem um mentor disponível a qualquer hora.
+O DIO Agent foi criado para acompanhar vocÃª nos Bootcamps e FormaÃ§Ãµes da DIO. A ideia Ã© simples: aprender na era da IA fica mais fÃ¡cil quando vocÃª tem um mentor disponÃ­vel a qualquer hora.
 
-Bons estudos, e vem com a gente. 🚀
+Bons estudos, e vem com a gente. ðŸš€
+
+
+
+## Laboratório prático: SQL Injection
+
+O projeto inclui uma demonstração local de SQL Injection:
+
+- `laboratorio/app.py`: aplicação intencionalmente vulnerável.
+- `laboratorio/app_corrigido.py`: versão protegida com consulta parametrizada.
+- `laboratorio/README.md`: objetivo, evidências, resultados e correção.
+
+### Executar os testes
+
+Com Python instalado, execute na raiz do repositório:
+
+```powershell
+python .\laboratorio\app.py
+python .\laboratorio\app_corrigido.py
+
+Os testes são exclusivamente locais e utilizam dados fictícios.
+```
